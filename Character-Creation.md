@@ -38,4 +38,4 @@ In case you want to read about classes in more detailed way, see them listed [he
 This part gives you a bit more freedom, because it is exactly your choice to add small bonus (+1) to any ability and attribute by
 yourself. The only limitation are within exclusive abilities, such as connection/necromantic magic. They possibly can be learned
 after, if you are lucky enough, but there's no way to obtain some of them in this menu.
-In case you want to read about statistics in more detailed way, see them listed here.
+In case you want to read about statistics in more detailed way, see them listed [here](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics).
