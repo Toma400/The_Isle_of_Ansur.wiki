@@ -11,4 +11,4 @@ I hope this is going to help you navigating and playing the game.
 
 ## Encyclopaedia Tree
 
-* Character creation
+* [Character Creation](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Character-Creation)
