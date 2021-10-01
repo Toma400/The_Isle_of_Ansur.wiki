@@ -3,18 +3,18 @@
 In the world of Baedoor, there are a lot of races and subraces, reaching impressive number of ~50 different cultures.
 In The Isle of Ansur though, you will be able to play with only some of them... at least for now.
 
-* Human
-  * Baedoorian
-  * Westernwaldian
-  * Nord
-  * Lunanian
-* Tri
-  * Saphtri
-  * Voitri
-  * Lunatri
-* Ormath
-* Ett
-* Ghlodd
+* [Human](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-races#human)
+  * [Baedoorian](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-races#baedoorian)
+  * [Westernwaldian](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-races#westernwaldian)
+  * [Nord](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-races#nord)
+  * [Lunanian](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-races#lunanian)
+* [Tri](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-races#tri)
+  * [Saphtri](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-races#saphtri)
+  * [Voitri](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-races#voitri)
+  * [Lunatri](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-races#lunatri)
+* [Ormath](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-races#ormath)
+* [Ett](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-races#ett)
+* [Ghlodd](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-races#ghlodd)
 
 ***
 # Human
