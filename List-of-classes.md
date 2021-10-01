@@ -1,26 +1,26 @@
 #Classes in The Isle of Ansur
 Classes determine your initial skills, enabling you to perform specific action more easily. Therefore, it is needed to choose wisely, since choosing class will lead you to different gameplay.
 
-* Undefined
+* [Undefined](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#undefined)
 * Fight-related classes
-  * Fighter
-  * Archer
-  * Gunslinger
-  * Assassin
+  * [Fighter](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#fighter)
+  * [Archer](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#archer)
+  * [Gunslinger](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#gunslinger)
+  * [Assassin](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#assassin)
 * Magic-related classes
-  * Mage
-  * Priest
-  * Illusionist
-  * Necromant
+  * [Mage](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#mage)
+  * [Priest](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#priest)
+  * [Illusionist](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#illusionist)
+  * [Necromant](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#necromant)
 * Avoidance-related classes
-  * Rogue
-  * Outlander
+  * [Rogue](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#rogue)
+  * [Outlander](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#outlander)
 * Community-related classes
-  * Trader
-  * Mechanic
-  * Blacksmith
+  * [Trader](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#trader)
+  * [Mechanic](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#mechanic)
+  * [Blacksmith](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#blacksmith)
 * Exclusive classes
-  * Ormath Shaman
+  * [Ormath Shaman](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#ormath-shaman)
 
 ***
 
