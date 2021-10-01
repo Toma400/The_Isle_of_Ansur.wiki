@@ -2,68 +2,68 @@
 Baedoor RPG system is based mostly on statistics, which are split into several categories - each one representing different value for gameplay.
 
 * General Stats
-  * Health Points
-  * Magic Points
-  * Rest Points
-  * Experience/Levels
-  * Weight
-  * Armour Points
-  * Hunger/Thirst
+  * [Health Points](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#health-points)
+  * [Magic Points](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#magic-points)
+  * [Rest Points](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#rest-points)
+  * [Experience/Levels](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#experiencelevels)
+  * [Weight](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#weight)
+  * [Armour Points](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#armour-points)
+  * [Hunger/Thirst](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#hungerthirst)
 * Powers
-  * Magic
-  * Tech
-  * Void
-  * Connection
+  * [Magic](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#magic)
+  * [Tech](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#tech)
+  * [Void](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#void)
+  * [Connection](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#connection)
 * Attributes
-  * Strength
-  * Dexterity
-  * Endurance
-  * Intelligence
-  * Charisma
+  * [Strength](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#strength)
+  * [Dexterity](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#dexterity)
+  * [Endurance](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#endurance)
+  * [Intelligence](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#intelligence)
+  * [Charisma](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#charisma)
 * Skills/abilities
   * Fight-related
-    * Shortswords
-    * Longswords
-    * Archery
-    * Firearms
+    * [Shortswords](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#shortswords)
+    * [Longswords](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#longswords)
+    * [Archery](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#archery)
+    * [Firearms](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#firearms)
   * Magic-related
-    * Castspelling
-    * Restoration Magic
-    * Transformation Magic
-    * Destruction Magic
-    * Necromancy
-    * Connection
+    * [Castspelling](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#castspelling)
+    * [Restoration Magic](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#restoration-magic)
+    * [Transformation Magic](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#transformation-magic)
+    * [Destruction Magic](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#destruction-magic)
+    * [Necromancy](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#necromancy)
+    * [Connection](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#connection-1)
   * Avoidance-related
-    * Sneaking
-    * Pickpocketing
-    * Lockpicking
-    * Traps
+    * [Sneaking](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#sneaking)
+    * [Pickpocketing](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#pickpocketing)
+    * [Lockpicking](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#lockpicking)
+    * [Trapspotting](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#trapspotting)
   * Social-related
-    * Trade
-    * Persuasion
+    * [Trade](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#trade)
+    * [Persuasion](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#persuasion)
   * Technical-related
-    * Repair
-    * Trapspotting
+    * [Repair](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#repair)
+    * [Traps](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#traps)
   * Resource-related
-    * Resource Processing
-    * Tools
-    * Smithery
-    * Herbalism
-    * Alchemy
+    * [Resource Processing](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#resource-processing)
+    * [Tools](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#tools)
+    * [Smithery](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#smithery)
+    * [Herbalism](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#herbalism)
+    * [Alchemy](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#alchemy)
   * Survival-related
-    * Healing
-    * Cooking
-    * Survival
-    * Toughness
+    * [Healing](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#healing)
+    * [Cooking](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#cooking)
+    * [Survival](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#survival)
+    * [Toughness](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#toughness)
 * Perks
   * Obtainable During Play
-    * Vehicle Driving
-    * Animal Trainer
-    * Toxin Immunity
+    * [Vehicle Driving](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#vehicle-driving)
+    * [Animal Trainer](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#animal-trainer)
+    * [Toxin Immunity](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#toxin-immunity)
   * Obtainable Exclusively
-    * Assassin Hit
-    * Trader Sight
-    * Animal Friend
+    * [Assassin Hit](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#assassin-hit)
+    * [Trader Sight](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#trader-sight)
+    * [Animal Friend](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#animal-friend)
 
 ***
 # General Stats
@@ -134,18 +134,20 @@ Gives better probability of successful sneaking.
 Gives better chance of successful stealing from someone's purse.
 ### Lockpicking
 Gives better chance of opening locked chests or door.
-### Traps
-Allows you to create various traps.
+### Trapspotting
+Allows you to spot traps before you fall into one.
 ### Trade
 Makes your trades less costful or avoiding some penalties.
 ### Persuasion
 Gives better chance of convincing someone by persuasion.
 ### Repair
 Allows you to repair vehicles and inventions.
-### Trapspotting
-Allows you to spot traps before you fall into one.
+### Traps
+Allows you to create various traps.
 ### Resource Processing
 Gives you more possibilities of processing found resources, allowing you for their further use.
+### Tools
+Allows you to repair tools and damaged pieces.
 ### Smithery
 Allows you to create blacksmith-related tools, armours and weapons, and being better quality with higher levels.
 ### Herbalism
