@@ -31,7 +31,7 @@ In case you want to read about races in more detailed way, see them listed [here
 Class is second most important choice you can make, since it gives you set of ability bonuses. These can be crucial in early game,
 allowing you to do some actions that you will not be able to do without them. It is also really good base for your character
 development, since you don't need to grind your character as much to reach higher levels of specific ability.
-In case you want to read about classes in more detailed way, see them listed here.
+In case you want to read about classes in more detailed way, see them listed [here](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes).
 
 ### Manual attribute/ability bonus
 
