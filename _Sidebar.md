@@ -1,3 +1,3 @@
-Encyclopaedia
-***
+### Encyclopaedia
+
 * Character Creation
