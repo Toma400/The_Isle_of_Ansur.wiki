@@ -13,6 +13,8 @@ In The Isle of Ansur though, you will be able to play with only some of them... 
   * Voitri
   * Lunatri
 * Ormath
+* Ett
+* Ghlodd
 
 ***
 # Human
@@ -116,3 +118,35 @@ This race of small, grey-skinned being is considered as one of the most powerful
 > **Magic + 2,**
 > **Void -20,**
 > **Connection + 7**
+
+***
+
+# Ett
+Etts are inhabitants of Dewehr Mountains of Rossevette island, creating highly technological civilisations within their cities occupying all nearby heights. Their technology is ancient and different from all other ones (being it baedoorish, saphtris, jitadoish, ghloddish and other), making etts keepers of old mysteries, when magic and technology weren't as separate as they are now...
+
+**Bonuses:**
+> Strength + 1,
+> Intelligence + 1,
+> Endurance + 2,
+> Dexterity - 1,
+> Smithery + 1,
+> Trap + 1 |||
+> **Tech + 3**
+
+***
+
+# Ghlodd
+Ghlodds are one of the oldest civilisations in whole Baedoor universe, yet one of the most advanced. Their technical team skills are reaching heights unreachable for other races, both in terms of complexity and efficiency. It is coming with disadvantage though: such advanced level of technicality is reachable by them only with teamwork, since no individual can create all resources possible for these inventions - at least if that individual don't want to waste most of his life creating resources for his projects.
+In the other hand, Ghlodds are really bound to their traditions and virtues, contemplating laws of universe. Their race is known for a lot of religious sects trying to achieve inner form of cognision by reinterpretation of any previous understandings.
+
+**Bonuses:**
+> Strenght + 1,
+> Endurance + 1,
+> Dexterity + 2,
+> Charisma - 1,
+> Repair + 1,
+> Tools + 1 |||
+> **Magic + 1,**
+> **Tech + 1,**
+> **Connection + 5**
+> **[no tech/magic penalty]**
