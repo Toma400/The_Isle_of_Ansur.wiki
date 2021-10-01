@@ -24,7 +24,7 @@ Gender choice is minor one, but can affect your relations with some NPCs, since 
 Race choice is dominant choice you can make in your game - even considering gameplay as a whole, both early game and late game.
 Races differ not only by different set of attributes, but also by specific perks and style - and also by relationships with NPCs.
 Therefore, that choice should be really thought out.
-In case you want to read about races in more detailed way, see them listed here.
+In case you want to read about races in more detailed way, see them listed [here](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-races).
 
 ### Class
 
