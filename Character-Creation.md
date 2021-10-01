@@ -1,7 +1,7 @@
 # Character Creation
 
 Character creation takes main role in early game, when you need to specify your role in the world, at least slightly.
-Creation is built on several choices you make, which are coming in such order:
+Creation of your character is built on several choices you make, which are coming in such order:
 
 * Name
 * Gender
