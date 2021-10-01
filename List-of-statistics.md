@@ -66,6 +66,30 @@ Baedoor RPG system is based mostly on statistics, which are split into several c
     * Animal Friend
 
 ***
+# Powers
+### Magic
+Reflects on how much magic points you has, and also how deeply are you involved in magic. Contradictory to **Tech** in most cases.
+### Tech
+Reflects your commitment for technology, allowing you to use more advanced elements. Contradictory to **Magic** in most cases.
+### Void
+Reflects your bounds to Void, being chaotic creative power, forced to order within universe. Contradictory to **Connection** in almost all cases.
+### Connection 
+Reflects laws of universe, order and schemes, forming shapes from essences. Contradictory to **Void** in almost all cases.
+
+***
+# Attributes
+### Strength
+Reflects on your weight points and power.
+### Dexterity
+Reflects on your speed, being connected to all sneak-related actions, as well as additional actions during turns while fighting/doing actions.
+### Endurance
+Reflects on your health points and speed of losing rest points, as well as regenerating.
+### Intelligence
+Reflects on your magic points and general learning speed.
+### Charisma
+Reflects on possible conversation options and whether your other traits can be considered penalty.
+
+***
 # Skills
 ### Shortswords
 Helps you fight better with any close-combat weapons with short blade.
@@ -121,7 +145,6 @@ Gives you various bonuses making your survival a bit easier to get through. With
 Makes your skin thick, therefore allowing you to deflect some hits or other effects less powerful.
 
 ***
-
 # Perks
 ### Vehicle Driving
 Allows player to use vehicles (such as ships, airships or trains) by itself.
