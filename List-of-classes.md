@@ -1,4 +1,4 @@
-#Classes in The Isle of Ansur
+# Classes in The Isle of Ansur
 Classes determine your initial skills, enabling you to perform specific action more easily. Therefore, it is needed to choose wisely, since choosing class will lead you to different gameplay.
 
 * [Undefined](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#undefined)
