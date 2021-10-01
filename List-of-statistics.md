@@ -1,6 +1,14 @@
 # Statistics
 Baedoor RPG system is based mostly on statistics, which are split into several categories - each one representing different value for gameplay.
 
+* General Stats
+  * Health Points
+  * Magic Points
+  * Rest Points
+  * Experience/Levels
+  * Weight
+  * Armour Points
+  * Hunger/Thirst
 * Powers
   * Magic
   * Tech
