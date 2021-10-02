@@ -3,7 +3,7 @@
 Here you will find detailed walkthrough for the game and all details that are not written extensively on game's Encyclopaedia.
 I hope this is going to help you navigating and playing the game.
 
-**The Isle of Ansur** is successor (and, in the same time, remake) of Between Shadows and Lights game, which was too crappy programmed to be released publicly. Remake of it will try to polish and expand all features of the BSaL, allowing you to feel the depth of that text-based sandbox RPG game its precedessor once was.
+**The Isle of Ansur** is successor (and, in the same time, remake) of Between Shadows and Lights game, which was too crappy programmed to be released publicly. Remake of it will try to polish and expand all features of the BSaL, allowing you to feel the depth of that text-based sandbox RPG game its precedessor once was. It is also based on Baedoor RPG 3.0 system, which is most refined version of it, adding several tweaks and new features.
 
 ## Short History
 
