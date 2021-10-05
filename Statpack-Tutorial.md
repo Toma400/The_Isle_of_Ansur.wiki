@@ -45,7 +45,7 @@ As you see, it contains key ("baedoorian" on top) and several values. While stat
 
 ***
 ## List of general player statistics
-It is list of all values you can use for races/classes creation. Values effects in-game are further explained [here](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics).
+It is list of all statistics values you can use for races/classes creation. Values effects in-game are further explained [here](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics).
 If you want to create bonus points to specific element, use positive value (n) - and for depleting element, use negative ones (-n).
 
 #### Powers
