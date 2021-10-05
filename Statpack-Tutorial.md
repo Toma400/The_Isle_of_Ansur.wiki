@@ -14,7 +14,7 @@ Remember that your statpack folder has to be lowercased and use underline instea
 Also don't forget about JSON syntax, since examples mentioned here shows how it should be done for one element. For more than one, you will need to follow syntax rules (files put in links can help to see syntax patterns).
 ***
 ## Races.json
-Races represents main factor of creating character statistic, adding bonuses for attributes, powers, sometimes also perks and abilities.
+Races represent main factor of creating character statistics, adding bonuses for attributes, powers, sometimes also perks and abilities.
 You can start by seeing vanilla template uploaded [here](https://drive.google.com/file/d/1nLyoPmMxBYhFnm1TzhfKntHXuwhNqwOd/view?usp=sharing).
 
 One of races uploaded can look like this:
