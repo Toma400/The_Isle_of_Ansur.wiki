@@ -43,6 +43,11 @@ As you see, it contains key ("baedoorian" on top) and several values. While stat
 * `spec_diamond` - boolean value, set by default to false. Makes player ignore Tech - Magic relation penalty.
 * `spec_moon` - boolean value, set by default to false. Makes player ignore Void - Connection relation penalty.
 
+## Classes.json
+Classes are almost identical to races, the difference is only focus: they mostly add abilities, and bonus for attributes is really rare. Perks can be added, though, same with powers. Using `spec_diamond/spec_moon` is not prohibited, but it's definitely lore-unfriendly, as this bonus comes only with race.
+
+Example file with three vanilla classes can be found [here](https://drive.google.com/file/d/1Dn0jOxeOzoqI2pqwwP3IiQA49IIyQ7kv/view?usp=sharing).
+
 ***
 ## List of general player statistics
 It is list of all statistics values you can use for races/classes creation. Values effects in-game are further explained [here](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics).
