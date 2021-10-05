@@ -2,11 +2,13 @@
 ***
 ## What is statpack?
 Statpack is set of one or more .json files adding one of following features:
-* Races
+* [Races](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Statpack-Tutorial#racesjson)
 * Classes
 * Items
 
 For each of these features it is needed respectively named .json file (races.json, classes.json, items.json), by default, placed in "stats/name_of_statpack/" directory. File itself needs to contain specific keys and values.
+* [General races/classes values](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Statpack-Tutorial#list-of-general-player-statistics)
+* General items values
 
 Remember that your statpack folder has to be lowercased and use underline instead of spaces. Folder name is considered as your mod ID and it is used for any further ID types (RID/CID/IID).
 ***
@@ -33,7 +35,7 @@ One of races uploaded can look like this:
     }
 }
 ```
-As you see, it contains key ("baedoorian" on top) and several values. While statistics are pretty straight-forward (you can see them listed here), other values could be explained:
+As you see, it contains key ("baedoorian" on top) and several values. While statistics are pretty straight-forward (you can see them listed [below](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Statpack-Tutorial#list-of-general-player-statistics)), other values could be explained:
 * `key` - name of your race, following rules of creating a folder (lowercase, underline). Used as a second part for RID.
 * `race_id` - also called "RID". It is ID which will be used for race. Remember that RID is basically name of your mod's folder and key.
 * `descript` - viewable name of your race in-game.
