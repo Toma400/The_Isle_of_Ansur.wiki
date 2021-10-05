@@ -48,6 +48,8 @@ Classes are almost identical to races, the difference is only focus: they mostly
 
 Example file with three vanilla classes can be found [here](https://drive.google.com/file/d/1Dn0jOxeOzoqI2pqwwP3IiQA49IIyQ7kv/view?usp=sharing).
 
+If you want to make your class exclusive to specific race, you can use `race_exclusive: RID` value, stating RID of selected race.
+
 ***
 ## List of general player statistics
 It is list of all statistics values you can use for races/classes creation. Values effects in-game are further explained [here](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics).
