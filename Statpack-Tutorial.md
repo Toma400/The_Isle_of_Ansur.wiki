@@ -3,7 +3,7 @@
 ## What is statpack?
 Statpack is set of one or more .json files adding one of following features:
 * [Races](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Statpack-Tutorial#racesjson)
-* Classes
+* [Classes](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Statpack-Tutorial#classesjson)
 * Items
 
 For each of these features it is needed respectively named .json file (races.json, classes.json, items.json), by default, placed in "stats/name_of_statpack/" directory. File itself needs to contain specific keys and values.
