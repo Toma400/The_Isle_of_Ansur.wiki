@@ -11,6 +11,7 @@ For each of these features it is needed respectively named .json file (races.jso
 * General items values
 
 Remember that your statpack folder has to be lowercased and use underline instead of spaces. Folder name is considered as your mod ID and it is used for any further ID types (RID/CID/IID).
+Also don't forget about JSON syntax, since examples mentioned here shows how it should be done for one element. For more than one, you will need to follow syntax rules (files put in links can help to see syntax patterns).
 ***
 ## Races.json
 Races represents main factor of creating character statistic, adding bonuses for attributes, powers, sometimes also perks and abilities.
