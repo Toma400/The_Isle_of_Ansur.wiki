@@ -5,6 +5,7 @@
   * [Classes](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes)
 * Lore
   * [Races](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-races)
+  * [Lore Background](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Lore-Background-of-The-Game)
 * Modding
   * [Main Mod Types](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Main-Mod-Types)
     * [Statpack Tutorial](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Statpack-Tutorial)
