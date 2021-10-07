@@ -19,6 +19,7 @@ Classes determine your initial skills, enabling you to perform specific action m
   * [Trader](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#trader)
   * [Mechanic](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#mechanic)
   * [Blacksmith](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#blacksmith)
+  * [Bard](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#bard)
 * Exclusive classes
   * [Ormath Shaman](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes#ormath-shaman)
 
@@ -132,6 +133,13 @@ This class is one of these that prefer steady work instead of adventures. Blacks
 > Shortswords - 1,
 > Longswords - 1,
 > Archery - 1
+
+# Bard
+Bard is class preferred by artists and all souls that don't fit the society enough to find ways to change it. Usually by charming music, but sometimes also by trickery.
+> Musicality + 1,
+> Persuasion + 1,
+> Pickpocketing + 1,
+> Toughness - 2
 
 # Ormath Shaman
 This is exclusive class obtainable only by ormaths, which offers you much more control over the wind and connection magic - but in the same time, it makes you even more weak on technical/void magic side. It is choice closing you some paths, but also opening one that is rarely opened...
