@@ -41,6 +41,7 @@ Baedoor RPG system is based mostly on statistics, which are split into several c
   * Social-related
     * [Trade](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#trade)
     * [Persuasion](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#persuasion)
+    * [Musicality](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#musicality)
   * Technical-related
     * [Repair](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#repair)
     * [Traps](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics#traps)
@@ -140,6 +141,8 @@ Allows you to spot traps before you fall into one.
 Makes your trades less costful or avoiding some penalties.
 ### Persuasion
 Gives better chance of convincing someone by persuasion.
+### Musicality
+Gives you better performances while playing instruments.
 ### Repair
 Allows you to repair vehicles and inventions.
 ### Traps
