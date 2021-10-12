@@ -1,13 +1,13 @@
 # Table of Contents
 
-* Baedoor Universe
-* Baedoor RPG System
-* Short History
-* RPG System 3.0 - What Has Changed?
+* [Baedoor Universe](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Baedoor-Introduction#what-is-baedoor)
+* [Baedoor RPG System](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Baedoor-Introduction#what-is-baedoor-rpg-system)
+* [Short History](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Baedoor-Introduction#short-history-of-baedoor-universe-and-rpg-system)
+* [RPG System 3.0 - What Has Changed?](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Baedoor-Introduction#overview---whats-new-whats-old)
 
 ***
 # What Is Baedoor?
-## Tl;dr or short overview:
+## Short overview:
 Baedoor is fantasy/steampunk/sci-fi world being created by me (Toma400 aka Tomasz Stępień in real life) since around 2004. It is parted into different continents, each having different civilisations, traditions, culture and impact on universe. Its history has about 4 thousands years, which ranges from ancient/medieval fantasy theme ("Pre-Era"), through late medieval and early steampunk ("Old Era") to late steampunk and some dieselpunk influences ("New Era"). 
 
 ## Author's perspective:
@@ -18,10 +18,12 @@ I'm now sharing it with you, with hope that you will find your place in universe
 
 ***
 # What Is Baedoor RPG System
-Baedoor RPG system is kinda classic in terms of gameplay: it allows you to do exactly similar things as most RPG systems, meaning you can fight, develop your character and follow the story, which depends on your choices and statistics. It never tried to be anything hugely distinct or original, as - as a player - I really enjoyed classic RPG systems. The only thing I found saddening about them, was their limitation within living world. And by that I mean not only "sandbox" aspect of it, but also core systems making smallest details (terrible for PC games) living somewhere under the hood.
+Baedoor RPG system is kinda classic in terms of gameplay: it allows you to do exactly similar things as most RPG systems, meaning you can fight, develop your character and follow the story, which depends on your choices and statistics. It never tried to be anything hugely distinct or original, as - as a player - I really enjoyed classic RPG systems. The only thing I found saddening about them, was their limitation within living world. And by that I mean not only "sandbox" aspect of it (player interaction), but also core systems making smallest details (terrible for PC games) living somewhere under the hood (so, world interaction with itself).
 
-Therefore, what is original about Baedoor RPG system is - I believe - its detailed care about smallest details, such as being open for player's imagination. It allows just skipping minutes on sitting in tavern, or do anywhere in borders of programmed locations and do almost anything, including also one of the most neglected sides of RPG genre: simulation, partly introduced in newer RPGs, such as house buying in Skyrim (or, Tibia and other MMORPGs). Sure, you can do that in Skyrim or other cRPGs. This is not the point though, since Baedoor was never made to be any alternative for them - rather opposite, it was a tribute for all culture that created me (TES series including) and make mostly me (!) feel that I live in some sort of home: 
-To better understand why I tell about RPG system like it doesn't exist in PCs, look at [Short History section](https://github.com/Toma400/The_Isle_of_Ansur/wiki/baedoor-introduction#short-history-of-baedoor-universe-and-rpg-system) explaining why this RPG System appeared in the first place, and why it wasn't made for PC or public use.
+Therefore, what is original about Baedoor RPG system is - I believe - its detailed care about smallest details, such as being open for player's imagination. It allows just skipping minutes on sitting in tavern, or go anywhere in borders of programmed locations and do almost anything, including also one of the most neglected sides of RPG genre: simulation, partly introduced in newer RPGs, such as house buying in Skyrim (or, Tibia and other MMORPGs) or games like The Sims.
+
+So yeah, these are (yet) uncommon, but you can do that in Skyrim or other cRPGs. This is not the point though, since Baedoor was never made to be any alternative for them - rather opposite, it was a tribute for all culture that created me (TES series including) and make mostly me (!) feel that I live in some sort of home: 
+To better understand why I tell about RPG system like it doesn't exist in PCs, look at [Short History section](https://github.com/Toma400/The_Isle_of_Ansur/wiki/baedoor-introduction#short-history-of-baedoor-universe-and-rpg-system) below, explaining why this RPG System appeared in the first place, and why it wasn't made for PC or public use.
 
 # Short History of Baedoor Universe and RPG System
 Baedoor RPG System was firstly introduced in two games introduced by me in my childhood, when I liked to create my own paper-based games and started creating Baedoor Universe. They didn't have strict name, being forever "work in progress", in fact, but I refer to them as "Countries" and "Baedoor" (being made around 2005 and 2008, but these dates can differ in ~year earlier/later, I don't remember that precisely).
