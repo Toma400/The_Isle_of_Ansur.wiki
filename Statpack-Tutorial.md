@@ -182,7 +182,7 @@ This lists all statistics used by items in vanilla Isle of Ansur. Some of them d
 
 ### Categories
 Categories refer to item usability and all other statistics are based on specific category. There are several categories:
-* **weapons** - used to fight
+* **weapons** - used to fight; use value `"stackable": false` with it
 * **clothes** - counting also armour and jewelry, used to be equipped in slots
 * **food** - counting also drinks, used to heal and restore your hunger/thirst if realistic system is turned on
 * **tools** - used to craft things or use in specific action
