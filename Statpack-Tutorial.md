@@ -107,6 +107,8 @@ Values are so short that we can explain them here:
   * 15-30 - for medium tasks
   * 30-100 - for big tasks
 
+You can see list of workplaces [here](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Statpack-Tutorial#workplaces).
+
 ***
 ## List of general player statistics
 It is list of all statistics values you can use for races/classes creation. Values effects in-game are further explained [here](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics).
@@ -177,3 +179,45 @@ This lists all statistics used by items in vanilla Isle of Ansur. Some of them d
 * `stackable` - refers whether item uses any individual properties or not, using logic values "true/false" ("false" only if it has individual properties)
 * `weight` - how much item weights
 * `min_price` and `max_price` - gives borders for prices, stating item price between these two
+
+### Categories
+Categories refer to item usability and all other statistics are based on specific category. There are several categories:
+* **weapons** - used to fight
+* **clothes** - counting also armour and jewelry, used to be equipped in slots
+* **food** - counting also drinks, used to heal and restore your hunger/thirst if realistic system is turned on
+* **tools** - used to craft things or use in specific action
+* **materials** - any resources used directly to make parts or items
+* **parts** - parts of items (tools, weapons, clothes, and more), used in crafting
+* **utils** - other items used for random actions
+
+### Statistics: Weapon Category
+* `type` - refers to type of weapon item represents. It is, in itself, similar to "category", because it separates some properties
+  * `shortsword` and `longsword` - swords
+  * `bow` and `crossbow` - classic ranged weapons
+  * `firearm` - any kind of guns
+* `max_quality` - refers to most advanced quality weapon can get (during crafting or trade, it will obtain random quality)
+  * `broken` - it is not useful at all
+  * `weak` - it is heavily damaged and works poorly
+  * `damaged` - it is not bad weapon, but it can work worse at some cases
+  * `average` - it works just fine, sometimes having troubles
+  * `good` - it is rather reliable weapon
+  * `forged` - it is solid weapon you can trust
+  * `hardened` - the best quality you can get in normal situation
+  * `ultimate` - unbreakable and extremely reliable weapon (used mostly for end-game weapons)
+* `average_dmg` - damage value
+* `dmg_yaw` - yaw of damage value (so, final damage has range between "average - yaw" and "average + yaw")
+* `block_chance` - **only for sword types** | percent chance of blocking damage if specific attack is used
+* `needs_U+` - states if you need experience to use that weapon (set to 0 enables weapon to almost everyone)
+### Statistics: Food Category
+* `healing` - value of healing
+* `healing_time` - time of healing (in turns); final healing value is result of multiplying `healing` with `healing_time`
+
+### Workplaces
+In case you want your item be craftable, here is the list of workplaces you can use for your crafting. Remember that you should type them without spaces and using lowercase characters in .jsons, names here are mostly to be more intuitive. 
+So, "Carry-on Woodprocessing Ensemble" will be "carry-on_woodprocessing_ensemble".
+* `Anvil` - used for smithing recipes
+* `Carry-on Woodprocessing Ensemble` - used with item in inventory, enables player to process wood into parts
+* `Furnace` - used for some resource-converting recipes, such as raw ores processing
+* `Gristmill` - used to process grain into flour
+* `Oven` - used for any more advanced meal-processing
+* `Well` - self-explainable, used to obtain water
