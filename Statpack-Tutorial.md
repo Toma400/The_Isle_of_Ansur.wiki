@@ -106,6 +106,7 @@ Values are so short that we can explain them here:
   * 5-15 - for really small tasks
   * 15-30 - for medium tasks
   * 30-100 - for big tasks
+* `repair_material` - not necessary. If used, it allows player to repair item with this specific item (IID is used).
 
 You can see list of workplaces [here](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Statpack-Tutorial#workplaces).
 
