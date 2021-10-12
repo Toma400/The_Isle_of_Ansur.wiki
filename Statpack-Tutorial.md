@@ -4,11 +4,11 @@
 Statpack is set of one or more .json files adding one of following features:
 * [Races](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Statpack-Tutorial#racesjson)
 * [Classes](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Statpack-Tutorial#classesjson)
-* Items
+* [Items](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Statpack-Tutorial#itemsjson--craftingjson)
 
-For each of these features it is needed respectively named .json file (races.json, classes.json, items.json), by default, placed in "stats/name_of_statpack/" directory. File itself needs to contain specific keys and values.
+For each of these features it is needed respectively named .json file (races.json, classes.json, items.json + crafting.json), by default, placed in "stats/name_of_statpack/" directory. File itself needs to contain specific keys and values.
 * [General races/classes values](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Statpack-Tutorial#list-of-general-player-statistics)
-* General items values
+* [General items values](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Statpack-Tutorial#list-of-general-item-statistics)
 
 Remember that your statpack folder name has to be lowercased and use underline instead of spaces. Folder name is considered as your mod ID and it is used for any further ID types (RID/CID/IID), therefore using other ways of writing it can cause issues.
 Don't also forget about JSON syntax, since examples mentioned here shows how it should be done for one element. For more than one, you will need to follow syntax rules (files put in links can help to see syntax patterns). Remember that numerical values don't use quotation marks, same with booleans taking only `true/false` values.
@@ -49,6 +49,63 @@ Classes are almost identical to races, the difference is only focus: they mostly
 Example file with vanilla classes can be found [here](https://drive.google.com/file/d/1Dn0jOxeOzoqI2pqwwP3IiQA49IIyQ7kv/view?usp=sharing).
 
 If you want to make your class exclusive to specific race, you can use `race_exclusive: RID` value, stating RID of selected race.
+
+## items.json (& crafting.json)
+These two .json files control existence of items (items.json) and their crafting (crafting.json). Choice of which ones should exist in your mod folder depends on purpose:
+* items.json alone is useful mostly if you create Globalpack (so items will not be craftable, but you will be able to find them in world)
+* crafting.json alone is useful if you want to add more recipes to vanilla items
+* both .json files are useful for any item-adding mod, whether it is pure Statpack or Globalpack
+
+Differences between each .jsons aren't big, they only differ by used keys - let's look:
+```
+{
+  "ayer_knife": [
+    {
+      "item_id": "ansur:ayer_knife",
+      "category": "weapon",
+      "type": "shortsword",
+      "descript": "Ayer Knife",
+      "stackable": false,
+      "weight": 1,
+      "max_quality": "good",
+      "min_price": 22,
+      "max_price": 25,
+      "average_dmg": 4,
+      "dmg_yaw": 1,
+      "block_chance": 10,
+      "needs_U+": 0
+    }
+  ]
+}
+```
+This is items.json file, limited for Ayer Knife item only. It has several keys, stating values needed for gameplay - values are explained in [this section](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Statpack-Tutorial#list-of-general-item-statistics).
+```
+{
+  "ansur:ayer_knife": [
+    {
+      "workplace": "anvil",
+      "material_1": "ansur:iron_ingot",
+      "material_2": "ansur:wooden_handle",
+      "skill_needed": "smithery",
+      "skill_level": 2,
+      "sp_spent": 45
+    }
+  ]
+}
+```
+In the meanwhile, here we have crafting.json file. It differs by:
+* using IID in main key ("ansur:ayer_knife"), while items.json uses only latter part
+* using different keys inside main key: they state crafting-related properties, such as where you can use the item
+
+Values are so short that we can explain them here:
+* `workplace` - is used to recognise which workplace it uses to be crafted. Handheld crafting items are counted as workplace too
+* `material_n` - material used for crafting (IID). Amount of keys can differ, depending on how advanced that crafting is
+* `skill_needed` - name of skill used for that crafting
+* `skill_level` - level of the skill mentioned above. Set it to 0 to make crafting available for almost everyone
+* `sp_spent` - stamina spent on that crafting action (amount should depend on effort, as in real life)
+  * 5-15 - for really small tasks
+  * 15-30 - for medium tasks
+  * 30-100 - for big tasks
 
 ***
 ## List of general player statistics
@@ -108,3 +165,15 @@ Perks should have usually boolean value (True/False). Boolean perks are listed w
 `   'perk_toxin_immunity' : n`
 `   'perk_animal_friend' : m`
 `   'perk_animal_trainer' : m`
+
+***
+## List of general item statistics
+This lists all statistics used by items in vanilla Isle of Ansur. Some of them depends on item category. Order doesn't matter, but it is better to make properties organised anyway.
+
+### General statistics
+* `item_id` - similarly to player statistics, this one states ID, in this case of an item (called also IID). It's syntax is "mod_name:item_name"
+* `category` - one of the most important elements of an item, states what this item do. List of categories will be below
+* `descript` - it states in-game name of an item
+* `stackable` - refers whether item uses any individual properties or not, using logic values "true/false" ("false" only if it has individual properties)
+* `weight` - how much item weights
+* `min_price` and `max_price` - gives borders for prices, stating item price between these two
