@@ -207,6 +207,7 @@ Categories refer to item usability and all other statistics are based on specifi
   * `forged` - it is solid weapon you can trust
   * `hardened` - the best quality you can get in normal situation
   * `ultimate` - unbreakable and extremely reliable weapon (used mostly for end-game weapons)
+* `durability` - number of uses before weapon turns to "broken" quality. You can repair it before it breaks to avoid that
 * `average_dmg` - damage value
 * `dmg_yaw` - yaw of damage value (so, final damage has range between "average - yaw" and "average + yaw")
 * `block_chance` - **only for sword types** | percent chance of blocking damage if specific attack is used
