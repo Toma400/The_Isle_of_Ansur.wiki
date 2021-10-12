@@ -159,7 +159,7 @@ If you want to create bonus points to specific element, use positive value (n) -
 `   'abil_toughness' : n`
 
 #### Perks
-Perks should have usually boolean value (True/False). Boolean perks are listed with `m`, integer (numerical) perks are listed with `n`.
+Perks should have usually boolean value (true/false). Boolean perks are listed with `m`, integer (numerical) perks are listed with `n`.
 
 `   'perk_assassin_hit' : m`
 `   'perk_trader_sight' : m`
@@ -167,6 +167,8 @@ Perks should have usually boolean value (True/False). Boolean perks are listed w
 `   'perk_toxin_immunity' : n`
 `   'perk_animal_friend' : m`
 `   'perk_animal_trainer' : m`
+
+Remember that perks should be rare, because they can give huge advantage for each race/class using it. It can balance out your race/class, though, so also don't restrict yourself if you find it fitting for the race. Use of perk usually comes with other statistics being a bit weaker than for non-perk class/race.
 
 ***
 ## List of general item statistics
