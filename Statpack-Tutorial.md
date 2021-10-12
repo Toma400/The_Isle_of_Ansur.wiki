@@ -50,7 +50,7 @@ Example file with vanilla classes can be found [here](https://drive.google.com/f
 
 If you want to make your class exclusive to specific race, you can use `race_exclusive: RID` value, stating RID of selected race.
 
-## items.json (& crafting.json)
+## Items.json (& crafting.json)
 These two .json files control existence of items (items.json) and their crafting (crafting.json). Choice of which ones should exist in your mod folder depends on purpose:
 * items.json alone is useful mostly if you create Globalpack (so items will not be craftable, but you will be able to find them in world)
 * crafting.json alone is useful if you want to add more recipes to vanilla items
