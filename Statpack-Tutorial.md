@@ -188,6 +188,7 @@ Categories refer to item usability and all other statistics are based on specifi
 * **weapons** - used to fight; use value `"stackable": false` with it
 * **clothes** - counting also armour and jewelry, used to be equipped in slots
 * **food** - counting also drinks, used to heal and restore your hunger/thirst if realistic system is turned on
+* **plants** - counting both normal and dried versions of plants
 * **tools** - used to craft things or use in specific action
 * **materials** - any resources used directly to make parts or items
 * **parts** - parts of items (tools, weapons, clothes, and more), used in crafting
@@ -227,5 +228,6 @@ So, "Carry-on Woodprocessing Ensemble" will be "carry-on_woodprocessing_ensemble
 * `Fire` - fireplaces of any kind, used for cooking and roasting food
 * `Furnace` - used for some resource-converting recipes, such as raw ores processing
 * `Gristmill` - used to process grain into flour
+* `Herbalist String` - used to dry plants
 * `Oven` - used for any more advanced meal-processing
 * `Well` - self-explainable, used to obtain water
