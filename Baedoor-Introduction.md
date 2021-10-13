@@ -53,13 +53,13 @@ Once WoB got released and I received positive feedback on it, I decided to part 
 * [2021] Spires of Baedoor `upcoming`
 * [2021] Civilisations of Baedoor `upcoming`
 
-After all, Baedoor universe now became something public, which I find both terrifying and exciting. I will try to show you as much of this universe as I can, and I hope that you will find yourself excited to wander on its lands and do whatever you like - even if it's just "another fantasy/steampunk world". Or maybe you even find yourself seeing this universe as something close to your heart, as I do.
+After all, Baedoor universe now became something public, which I find both terrifying and exciting. I will try to show you as much of this universe as I can, and I hope that you will find yourself excited to wander on its lands and do whatever you like - even if it's just "another fantasy/steampunk world". Or maybe you find yourself seeing this universe as something close to your heart, as I do.
 
 # Overview - what's new, what's old
 Baedoor RPG System 3.0, written exclusively for IoA, tries to cross the limits of version 2.0 and introduce as many features of 1.0 as it is possible within rational use (so, that it won't burn your memory card). It is take on finding a balance between freedom and different platform limtations, being PC.
 
 ## Statistics
-Statistics were always huge part of Baedoor RPG system, but the power they hold over character was pretty small, making them kinda aesthetical. Version 3.0 tries to focus more on statistics dependency, making game more intuitive for any RPG player - systems of crafting and abilities are expanded, allowing player to feel more power with developed character. In the same time, 3.0 comes back to idea integrated in 1.0 system and abandoned in version 2.0: actual action also learns you skills, making your development not as strict as 2.0 version was (initially introduced in BSaL). You can remember such system from Elder Scrolls series, and it is basically the same thing.
+Statistics were always huge part of Baedoor RPG system, but the power they hold over character was pretty small, making them kinda aesthetical. Version 3.0 tries to focus more on statistics dependency, making game more intuitive for any RPG player - systems of crafting and abilities are expanded, allowing player to feel more power with developed character. In the same time, 3.0 comes back to idea integrated in 1.0 system and abandoned in version 2.0: actual action also make you learn skills, making your development not as strict as 2.0 version was (initially introduced in BSaL). You can remember such system from Elder Scrolls series, and it is basically the same thing.
 Smaller amount of statistics from 2.0 is kept, though, because 1.0 version - being loosely dependent on them - could make skill for almost any action you took (it counted more than 200 skills being in games using 1.0 system).
 
 ## World
