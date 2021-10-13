@@ -43,17 +43,44 @@ In the same time, I also expanded some universe aspects - both by finding old no
 The last part of Baedoor universe expansion - by the time I write this - came with [Wastelands of Baedoor](https://www.curseforge.com/minecraft/mc-mods/wastelands-of-baedoor) mod for Minecraft, made in MCreator in 2020, and remade from early 2021. The idea appeared mostly from me being frustrated that you can't farm sand in vanilla game, but it quickly expanded to several other features I wanted to include in my mod. After all, I decided to make it bound to my universe, since I tend to do that all the time with a lot of my creations. It also helped me with deciding which features and items should go into WoB, because Baedoor universe had grounded features for a lot of time - my work was only to make it Minecraft-friendly.
 
 Once WoB got released and I received positive feedback on it, I decided to part it into at least three pieces, explaining in more detailed way the lore, and including mechanics that would make WoB unbearably huge mod other way. And since I felt burned out lately, I decided to also renew BSaL - making use of my modding experience from past year. To make it distinct, I decided to go with new name: The Isle of Ansur. IoA is, though, fully what I wanted BSaL to be, so calling it just "Between Shadows and Lights: The Isle of Ansur" is not a mistake. I can make another isles available as vanilla expansions for this game, so it is possible that I will use new titles as add-on names. As of now, Baedoor creations can be listed as such:
-* [2004] Lands <not official>
-* [2005] Other Lands <not official>
-* [2008] Baedoor <not official>
-* [2018] Between Shadows and Lights <not official>
+* [2004] Lands `not official`
+* [2005] Other Lands `not official`
+* [2008] Baedoor `not official`
+* [2018] Between Shadows and Lights `not official`
 * [2021] [Wastelands of Baedoor](https://www.curseforge.com/minecraft/mc-mods/wastelands-of-baedoor)
-* [2021] Between Shadows and Lights: The Isle of Ansur <upcoming>
-* [2021] Spires of Baedoor <upcoming>
-* [2021] Civilisations of Baedoor <upcoming>
+* [2021] Between Shadows and Lights: The Isle of Ansur `upcoming`
+* [2021] Spires of Baedoor `upcoming`
+* [2021] Civilisations of Baedoor `upcoming`
 
 After all, Baedoor universe now became something public, which I find both terrifying and exciting. I will try to show you as much of this universe as I can, and I hope that you will find yourself excited to wander on its lands and do whatever you like - even if it's just "another fantasy/steampunk world". Or maybe you even find yourself seeing this universe as something close to your heart, as I do.
 
 # Overview - what's new, what's old
-Statistics were always huge part of Baedoor RPG system, but the power they hold over character was pretty small, making them. Version 3.0 tries to focus more on statistics dependency, making game more intuitive for any RPG player - systems of crafting and abilities are expanded, allowing player to feel more power with developed character. In the same time, 3.0 comes back to idea integrated in 1.0 system and abandoned in version 2.0: actual action also learns you skills, making your development not as strict as 2.0 version was (initially introduced in BSaL)
+Baedoor RPG System 3.0, written exclusively for IoA, tries to cross the limits of version 2.0 and introduce as many features of 1.0 as it is possible within rational use (so, that it won't burn your memory card). It is take on finding a balance between freedom and different platform limtations, being PC.
 
+## Statistics
+Statistics were always huge part of Baedoor RPG system, but the power they hold over character was pretty small, making them kinda aesthetical. Version 3.0 tries to focus more on statistics dependency, making game more intuitive for any RPG player - systems of crafting and abilities are expanded, allowing player to feel more power with developed character. In the same time, 3.0 comes back to idea integrated in 1.0 system and abandoned in version 2.0: actual action also learns you skills, making your development not as strict as 2.0 version was (initially introduced in BSaL). You can remember such system from Elder Scrolls series, and it is basically the same thing.
+Smaller amount of statistics from 2.0 is kept, though, because 1.0 version - being loosely dependent on them - could make skill for almost any action you took (it counted more than 200 skills being in games using 1.0 system).
+
+## World
+Version 1.0 took place in both Pre-Era and Old Era, depending on game using it. Since version 2.0, times have changed and new version is following that path. Even further, as version 3.0 enables you to have realistic systems within game (again 1.0 parity), such as real time, in IoA exclusively you will be able to be in exact time as in Baedoor (being year 921NE, for year 2021 in our universe). All game events will take that time boundaries in mind, referencing to it with past and current events.
+This is why I recommend playing realistic game mode in IoA once it is finished: you will be able to not only immerse with the game fully, but also follow events by checking magazines and having actual knowledge of lore.
+
+## Mechanics
+Previously mentioned realistic mode makes you more bound to 1.0 system, but as a choice. You can enable each element of it separately:
+* Realistic Time - makes game time exact time of our world. So: if you have time-limited quest, such as nighttime robbery, you need to wait for night, or to change your PC clock time. This system is the most gamechanging one, since it also affects sleeping and some exclusive features.
+* Hunger/Thirst - additional system, requiring you to drink and eat regularly
+* Permanent Death - will lock your save after death
+
+Other than that, 2.0 systems are rewritten, trying to aim for less complicated, but more playful fights, and addition of new elements such as crafting, which weren't in BSaL originally.
+
+## Freedom
+Last but not least, version 3.0 will focus on giving player as much freedom as they would want. It is still limited by my coding knowledge, but now it tries to avoid some basic problems BSaL had. Suggestions on what you will like to be added are very welcome (and can be specified in "issues" tab of this GitHub)
+
+***
+# Future
+I do not know where future will lead me with my projects - whether they will be my free time stuff or something I do more "officially". For now, I will try to finish my current projects (WoB, CoB, SoB, IoA). There may come some English poems or stories within this universe too, although I can't guarantee that, since I don't feel as thoughtful writing in English language. I also plan to write several Baedoor-related concept music albums.
+
+In my dreams, there's idea of proper cRPG game, being in vein of Arcanum: Of Steampunk and Magick Obscura, or even Skyrim... but that's just loose idea for the future. When I have enough money, coding knowledge, maybe even people helping me with this project. But I'd love to make such big, sandbox game based on Baedoor universe. This is partly why I decided to make IoA.
+
+If you want to be up-to-date with any news, join [my Discord server](https://discord.gg/GbTw9KqnrE), where I cover almost all my art.
+And this is the end of our journey, but I'm glad I took it. I hope you too. As lunatris would say farewell: "take care, my brother!"
