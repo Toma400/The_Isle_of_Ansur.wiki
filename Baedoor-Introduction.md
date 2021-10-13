@@ -7,12 +7,13 @@
 
 ***
 # What Is Baedoor?
-## Short overview:
+## Short overview
+
 Baedoor is fantasy/steampunk/sci-fi world being created by me (Toma400 aka Tomasz Stępień in real life) since around 2004. It is parted into different continents, each having different civilisations, traditions, culture and impact on universe. Its history has about 4 thousands years and three eras, which range from ancient/medieval fantasy theme ("Pre-Era"), through late medieval and early steampunk ("Old Era") to late steampunk and some dieselpunk influences ("New Era"). 
 
 This is how you can label my universe within typical scheme, if you want to. I'd personally suggest reading some of my personal notes further to understand why I perceive that differently, but of course, labelling has its advantages and rights (especially as Baedoor was never made out of context and it was strongly influenced by many games, books, music and other things I enjoyed at the time). If you want to hear my story, read on.
 
-## Author's perspective:
+## Author's perspective
 
 Since that world became my obsession and life-long journey, I prefer to name myself an "archaeologist" of it, not the creator: just because creation process had several parts, ranging from my extreme childhood (I was 7 y/o when I started) to now. Therefore now, when I try to make Baedoor universe more public and organised, I do not only need to fill the holes of what I created recently, but I also discover my neverending notes from childhood, being written in dozens of notebooks. A lot of this knowledge I have forgotten and I rediscover it now, making me feel like I no longer create my universe: I encounter it by dreaming about it and find traces of elder civilisations living in the times when I didn't really have consciousness of what I'm doing. Or did I? I will never fully know. And I feel like it truly makes it beautiful, shaping my person in more thoughtful way than it would do being written from scratch.
 I'm now sharing it with you, with hope that you will find your place in universe that I, fully understanding what that word means, can call my forever home.
