@@ -215,6 +215,8 @@ Categories refer to item usability and all other statistics are based on specifi
 ### Statistics: Food Category
 * `healing` - value of healing
 * `healing_time` - time of healing (in turns); final healing value is result of multiplying `healing` with `healing_time`
+* `hunger_thirst` - says whether it is potion or food
+* `ht_restore` - points of hunger/thirst values restored
 
 ### Workplaces
 In case you want your item be craftable, here is the list of workplaces you can use for your crafting. Remember that you should type them without spaces and using lowercase characters in .jsons, names here are mostly to be more intuitive. 
