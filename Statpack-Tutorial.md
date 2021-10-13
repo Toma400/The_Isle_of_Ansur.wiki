@@ -224,6 +224,7 @@ In case you want your item be craftable, here is the list of workplaces you can 
 So, "Carry-on Woodprocessing Ensemble" will be "carry-on_woodprocessing_ensemble".
 * `Anvil` - used for smithing recipes
 * `Carry-on Woodprocessing Ensemble` - used with item in inventory, enables player to process wood into parts
+* `Fire` - fireplaces of any kind, used for cooking and roasting food
 * `Furnace` - used for some resource-converting recipes, such as raw ores processing
 * `Gristmill` - used to process grain into flour
 * `Oven` - used for any more advanced meal-processing
