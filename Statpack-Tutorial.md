@@ -185,14 +185,15 @@ This lists all statistics used by items in vanilla Isle of Ansur. Some of them d
 
 ### Categories
 Categories refer to item usability and all other statistics are based on specific category. There are several categories:
-* **weapons** - used to fight; use value `"stackable": false` with it
-* **clothes** - counting also armour and jewelry, used to be equipped in slots
+* **weapon** - used to fight; use value `"stackable": false` with it
+* **cloth** - counting also armour and jewelry, used to be equipped in slots
 * **food** - counting also drinks, used to heal and restore your hunger/thirst if realistic system is turned on
-* **plants** - counting both normal and dried versions of plants
-* **tools** - used to craft things or use in specific action
-* **materials** - any resources used directly to make parts or items
-* **parts** - parts of items (tools, weapons, clothes, and more), used in crafting
-* **utils** - other items used for random actions
+* **plant** - counting both normal and dried versions of plants
+* **tool** - used to craft things or use in specific action
+* **weapon_tool** - used for multitools, used for both fight and other actions; uses both exclusive statistics
+* **material** - any resources used directly to make parts or items
+* **part** - parts of items (tools, weapons, clothes, and more), used in crafting
+* **utility** - other items used for random actions
 
 ### Statistics: Weapon Category
 * `type` - refers to type of weapon item represents. It is, in itself, similar to "category", because it separates some properties
