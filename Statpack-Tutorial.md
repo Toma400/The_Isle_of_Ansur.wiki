@@ -200,6 +200,8 @@ Categories refer to item usability and all other statistics are based on specifi
   * `shortsword` and `longsword` - swords
   * `bow` and `crossbow` - classic ranged weapons
   * `firearm` - any kind of guns
+* `subtype` - optional. Refers for special subtypes of weapons, such as
+  * `rapier` - has chance to deal second weaker attack during player's turn
 * `max_quality` - refers to most advanced quality weapon can get (during crafting or trade, it will obtain random quality)
   * `broken` - it is not useful at all
   * `weak` - it is heavily damaged and works poorly
