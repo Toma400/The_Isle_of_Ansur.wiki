@@ -200,8 +200,12 @@ Categories refer to item usability and all other statistics are based on specifi
   * `shortsword` and `longsword` - swords
   * `bow` and `crossbow` - classic ranged weapons
   * `firearm` - any kind of guns
+  * `ranged` - other throwables, base on slightly different skill math (general experience and ranged weapons)
 * `subtype` - optional. Refers for special subtypes of weapons, such as
   * `rapier` - has chance to deal second weaker attack during player's turn
+  * `vanishable` - for `ranged` type, it means that after using item is removed from inventory
+    * can be stackable
+    * durability is usually 1, as it is single use (setting item on 1 durability can also achieve the same effect without vanishable key)
 * `max_quality` - refers to most advanced quality weapon can get (during crafting or trade, it will obtain random quality)
   * `broken` - it is not useful at all
   * `weak` - it is heavily damaged and works poorly
@@ -216,6 +220,10 @@ Categories refer to item usability and all other statistics are based on specifi
 * `dmg_yaw` - yaw of damage value (so, final damage has range between "average - yaw" and "average + yaw")
 * `block_chance` - **only for sword types** | percent chance of blocking damage if specific attack is used
 * `needs_U+` - states if you need experience to use that weapon (set to 0 enables weapon to almost everyone)
+* `self-harm_chance` - optional, states if player can be harmed with damage
+  * `self-harm_skill` - if above is used, states if skills can make chance smaller
+  * `self-harm_percent` - if above is used, this value states how much of initial damage player takes
+    * `self-harm_yaw` - optional, states how much percent difference can randomly be chosen
 ### Statistics: Food Category
 * `healing` - value of healing
 * `healing_time` - time of healing (in turns); final healing value is result of multiplying `healing` with `healing_time`
