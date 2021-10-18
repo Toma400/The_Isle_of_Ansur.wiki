@@ -1,0 +1,4 @@
+# **THE ISLE OF ANSUR END USER LICENSE AGREEMENT**
+This document states precise license for both The Isle of Ansur game and Baedoor RPG System 3.0, included in this product. There is also separate license at the end of this document, stating conditions of use for Baedoor universe (used in The Isle of Ansur and Baedoor Mods series).
+
+If the action is not stated in End User License Agreement (later: EULA), therefore is by default not allowed. In case you have interest on it being allowed, contact the author and include your proposal. It can be considered for further changing of EULA. Author restricts the right to change EULA in any time, and new laws coming with that change apply immediately.
