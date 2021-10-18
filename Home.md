@@ -14,4 +14,5 @@ You can also read [detailed history of the world](https://github.com/Toma400/The
 
 * [What Is Baedoor?](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Baedoor-Introduction)
 * [FAQ](https://github.com/Toma400/The_Isle_of_Ansur/wiki/FAQ)
+* [EULA](https://github.com/Toma400/The_Isle_of_Ansur/wiki/EULA)
 * [Character Creation](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Character-Creation)
