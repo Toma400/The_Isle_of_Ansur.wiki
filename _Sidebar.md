@@ -6,6 +6,9 @@
   * [Statistics](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics)
   * [Classes](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-classes)
   * [Races](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-races)
+* Gameplay
+  * Crafting
+    * [Workplaces](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Workplaces)
 * Lore
   * [Lore Background](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Lore-Background-of-The-Game)
 * Modding
