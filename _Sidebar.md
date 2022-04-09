@@ -1,6 +1,7 @@
 ### [Encyclopaedia](https://github.com/Toma400/The_Isle_of_Ansur/wiki)
 
 * [Introduction to Baedoor](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Baedoor-Introduction)
+  * [Baedoor RPG System](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Baedoor-RPG-System)
 * [FAQ](https://github.com/Toma400/The_Isle_of_Ansur/wiki/FAQ)
 * [Character Creation](https://github.com/Toma400/The_Isle_of_Ansur/wiki/Character-Creation)
   * [Statistics](https://github.com/Toma400/The_Isle_of_Ansur/wiki/List-of-statistics)
