@@ -4,7 +4,9 @@ Isle of Ansur is created with system allowing other people to join their own mod
 
 Note that these three mod types are not the only ones that will be available to make, but these three are supported by the game itself and its module managment system.
 
-You can distribute any of these mods either as folders to be put manually, or via .zip file with same structure as you'd put folders to base game.
+You can distribute any of these mods either as folders to be put manually, or via `.zip` file with same structure as you'd put folders to base game.
+
+If you are not sure if your pack has correct hierarchy, you can refer to [this example pack containing folder structure for vanilla](https://drive.google.com/file/d/1XbetQ8Z4n5yiZ0JlUEjQ0VM438LCi1JD/view?usp=sharing) (in normal pack stuff.txt should be .jsons stated in statpack/worldpack tutorials).
 ***
 ## Statpack
 Statpack is module made only for "/stats/" path, and can contain either new races, new classes or new items.
