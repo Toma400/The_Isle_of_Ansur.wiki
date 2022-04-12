@@ -3,6 +3,8 @@
 Isle of Ansur is created with system allowing other people to join their own modules into Isle of Ansur, making kind of mod-relation for original content. Due to that system though, there are three main mod types modders will be able to do.
 
 Note that these three mod types are not the only ones that will be available to make, but these three are supported by the game itself and its module managment system.
+
+You can distribute any of these mods either as folders to be put manually, or via .zip file with same structure as you'd put folders to base game.
 ***
 ## Statpack
 Statpack is module made only for "/stats/" path, and can contain either new races, new classes or new items.
