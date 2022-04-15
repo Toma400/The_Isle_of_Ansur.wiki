@@ -21,7 +21,7 @@ All of these IDs follow the same pattern: each of them contain `namespace` and
 `namespace:raw_ID`
 
 IDs are generated automatically during data loading stage of the game, although
-mod creators are asked to attach them to their content additionally for data safety
+mod creators can be asked to attach them to their content additionally for data safety
 purposes.
 
 ---
