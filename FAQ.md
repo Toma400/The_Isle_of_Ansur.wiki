@@ -3,6 +3,7 @@ Here you will find all commonly asked questions, or the ones I found important t
 
 * [General Questions](https://github.com/Toma400/The_Isle_of_Ansur/wiki/FAQ#general-questions)
 * [Technical Questions](https://github.com/Toma400/The_Isle_of_Ansur/wiki/FAQ#technical-questions)
+* [Modding Support Questions](https://github.com/Toma400/The_Isle_of_Ansur/wiki/FAQ#modding-support-questions)
 * [Copyright Questions](https://github.com/Toma400/The_Isle_of_Ansur/wiki/FAQ#copyright-questions)
 
 ***
@@ -33,6 +34,21 @@ Go into your saved profile (it is placed in "saves/" directory and uses name of 
 
 ## 2. Can I use different settings on different saves?
 Yes, you can. Remember though that - if you want to convert them - you can only convert non-realistic settings into realistic one. It is protection from bugs that could come from time differences and lack of statistics.
+
+***
+
+# Modding Support Questions
+## 1. Can I change my pack's name? Or my items/races/classes name?
+Yes, and no. You are absolutely free to change any `descript` names in your pack,
+since those are mutable values. 
+
+If you attempt to change names that are used for pack's ID though, do it only 
+if you never published this pack earlier. ID names are - for now, at least - immutable,
+which means that if person played the game with your pack, removing or changing these
+values will most likely crash the game.
+
+There's a chance IoA will start to handle such exceptions, but for now I can't promise
+it being worked on.
 
 ***
 
