@@ -38,7 +38,6 @@ Yes, you can. Remember though that - if you want to convert them - you can only 
 ***
 
 # Modding Support Questions
-# Modding Support Questions
 ## 1. I want to upload my mod. Where should I?
 You have plenty of options. Obviously, you can host whole new project as GitHub
 repository or itch.io one, for example, or share link to Google Drive/DropBox with file.  
