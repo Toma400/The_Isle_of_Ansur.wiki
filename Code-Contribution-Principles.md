@@ -67,3 +67,22 @@ gt1 = Text(text="menu__button_exit",     fonts="menu", size=30, pos=(50,64)).lst
 gt2 = Text(text="menu__button_settings", fonts="menu", size=30, pos=(50,70)).lstr().colour(tcol="#4E3510").put(screen)
 gt3 = Text(text="menu__button_packs",    fonts="menu", size=30, pos=(50,76)).lstr().colour(tcol="#4E3510").put(screen)
 ```
+
+### 5. Fluent programming
+You may have also spotted big amount of dots in example above. This is because most objects will have methods with `@Callable` decorator. Let's try to deconstruct this to be pythonic:
+```python
+gt1 = Text(text="menu__button_exit", fonts="menu", size=30, pos=(50,64))
+gt1.lstr()
+gt1.colour(tcol="#4E3510")
+gt1.put(screen)
+gt2 = Text(text="menu__button_settings", fonts="menu", size=30, pos=(50,70))
+gt2.lstr()
+gt2.colour(tcol="#4E3510")
+gt2.put(screen)
+gt3 = Text(text="menu__button_packs", fonts="menu", size=30, pos=(50,76))
+gt3.lstr()
+gt3.colour(tcol="#4E3510")
+gt3.put(screen)
+```
+You can also probably use some loop to auto-put each of repeating functions (such as `lstr()` and `put(screen)`) to each object, but this does take away either control over the object, or cleaniness of the code.  
+My solution for this is decorator returning `self` for each method - this way you can append methods like you do in Java, without hurt to how readable your code will be.
