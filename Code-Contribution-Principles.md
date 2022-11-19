@@ -6,7 +6,7 @@ As this project is (and will be) maintained by only one person, I request all co
 
 ### 1. Try to avoid list comprehensions and long one-line code*
 List comprehensions are powerful tool, but as much as they can be helpful, their syntax is quite confusing. I prefer using typical syntax for loops or maps. That said, it doesn't mean you can't use comprehensions at all, but be extremely picky, as it will be first thing I may ask you to change.  
-Long one-line code is quite obvious requirement, although it has caveats, explained in next two principles:
+Long one-line code being ommited is quite obvious requirement, although it has caveats, explained in next two principles:
 
 ### 2. Use ';' and make one-line code if next action is closely related
 I use non-pythonic semicolon to fit code which is closely related and happens immediately after itself. This way I can mix importing modules with some actual work on them, making further code cleaner:
