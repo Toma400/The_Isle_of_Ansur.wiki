@@ -84,5 +84,6 @@ gt3.lstr()
 gt3.colour(tcol="#4E3510")
 gt3.put(screen)
 ```
-You can also probably use some loop to auto-put each of repeating functions (such as `lstr()` and `put(screen)`) to each object, but this does take away either control over the object, or cleaniness of the code.  
+You can see how inefficient it is.  
+Maybe you can also use some loop to auto-put each of repeating functions (such as `lstr()` and `put(screen)`) to each object, but this does take away either control over the object, or cleaniness of the code.  
 My solution for this is decorator returning `self` for each method - this way you can append methods like you do in Java, without hurt to how readable your code will be.
