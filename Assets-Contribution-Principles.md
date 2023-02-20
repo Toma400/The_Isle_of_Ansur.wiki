@@ -1,6 +1,6 @@
 Welcome on page which serves as guiding point for anyone who would like to contribute to The Isle of Ansur game through assets making.
 
-This page is made mostly to address AI generated images, but at times go further, it can expand with some other principles (if needed).
+This page is made mostly to address AI generated images, but as time goes further, it can expand with some other principles (if needed).
 
 ---
 
