@@ -87,3 +87,9 @@ gt3.put(screen)
 You can see how inefficient it is.  
 Maybe you can also use some loop to auto-put each of repeating functions (such as `lstr()` and `put(screen)`) to each object, but this does take away either control over the object, or cleaniness of the code.  
 My solution for this is [decorator returning `self` for each method](https://gist.github.com/Toma400/0450fbdf5c7472965a86f13602ac1afd) - this way you can append methods like you do in Java, without hurt to how readable your code will be.
+
+### 6. Try to use "Pyramid importing"
+It is the least important request, but imports being neatly distributed in reversed pyramid shape are just great to look at. I tend to organise them
+by purpose, when all long-named imports go on top, as well as imports which are immediately used (as in [line 6 of main.py file](https://github.com/Toma400/The_Isle_of_Ansur/blob/c08860118351174f944882e226a4939f941bcaaf/main.py#L6) - look at section 2.).
+
+<img src="https://cdn.discordapp.com/attachments/1032394559780552744/1078064849457778688/pyramid.png" width=500, height=400>
