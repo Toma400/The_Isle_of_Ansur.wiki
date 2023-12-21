@@ -10,7 +10,8 @@ There's small exception though, if you used AI to generate things to inspire you
 
 ### Contribution use rights are permanently moved to developer in lore context
 Whatever you pass as a contribution, you grant The Isle of Ansur developer right to use it within the lore context permanently, with also possibly modifying the asset if specific need is required.  
-This means, as an example, book you've written, to be used in any form in the future, in either The Isle of Ansur, Baedoor Encyclopaedia, or any other creation which uses Baedoor lore. Or, as another example, your concept art, to be recontextualised as part of Encyclopaedia, game manual, or reshaped into model asset for game use (by some human artist).  
+This means, for instance, book you've written to be used in any form in the future, in either The Isle of Ansur, Baedoor Encyclopaedia, or any other creation which uses Baedoor lore. Or, as another example, your concept art, to be recontextualised as part of Encyclopaedia, game manual, or reshaped into model asset for game use (by some human artist).  
+
 Things I do not get permission for is possibility to use this art commercially as a separate product - I cannot sell book you've written as separate thing. But I can sell game I made with said book being one of many in there (however it's unlikely scenario, as current contribution rules are
 explicitly to solve problems of volunteering system and me considering free distribution as default).
 
