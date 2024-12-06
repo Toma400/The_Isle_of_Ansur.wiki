@@ -1,6 +1,6 @@
-Welcome on page which serves as guiding point for anyone who would like to contribute to The Isle of Ansur game through assets making.
+Welcome on page which serves as guiding point for anyone who would like to contribute to The Isle of Ansur game through assets making. Contents written here are considered a contract to be abided by both parties - a contributor and owner of leading developer (Toma400).
 
-This page is made mostly to address AI generated images, but as time goes further, it can expand with some other principles (if needed).
+This page can expand over time given there's a reason to it. That said, if contributor abode by previous rules, they are considered upheld unless there's explicit agreement from contributor to follow updated version of those principles.
 
 ---
 
@@ -9,7 +9,7 @@ As a developer and artist, I highly despise AI generated content, and so I do re
 There's small exception though, if you used AI to generate things to inspire you, but later did everything by hand, this is acceptable way. I would recommend not supporting AI movement though, [for reasons I explained in this thread](https://twitter.com/TheTrueToma400/status/1603461727680602113).
 
 ### Contribution use rights are permanently moved to developer in lore context
-Whatever you pass as a contribution, you grant The Isle of Ansur developer right to use it within the lore context permanently, with also possibly modifying the asset if specific need is required.  
+Whatever you pass as a contribution, you grant The Isle of Ansur developer right to use it within the lore context permanently, with also possibility to modify the asset if there's a need.  
 This means, for instance, book you've written to be used in any form in the future, in either The Isle of Ansur, Baedoor Encyclopaedia, or any other creation which uses Baedoor lore. Or, as another example, your concept art, to be recontextualised as part of Encyclopaedia, game manual, or reshaped into model asset for game use (by some human artist).  
 
 Things I do not get permission for is possibility to use this art commercially as a separate product - I cannot sell book you've written as separate thing. But I can sell game I made with said book being one of many in there (however it's unlikely scenario, as current contribution rules are
