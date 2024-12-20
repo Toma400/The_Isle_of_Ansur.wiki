@@ -1,3 +1,5 @@
+### These guidelines are no longer stored on GitHub and can be outdated. For newest version of guide please refer to [this page](https://baedoor.github.io/wcontr/_guidelines.html).
+
 Welcome on page which serves as guiding point for anyone who would like to contribute to The Isle of Ansur game through assets making. Contents written here are considered a contract to be abided by both parties - a contributor and owner of leading developer (Toma400).
 
 This page can expand over time given there's a reason to it. That said, if contributor abode by previous rules, they are considered upheld unless there's explicit agreement from contributor to follow updated version of those principles.
